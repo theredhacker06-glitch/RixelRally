@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#17123b">
+<title>PIXELPLAY — Free Web Arcade</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/lucide@latest"></script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="publicSite" class="shell">
+<header>
+ <div class="brand" id="brand"><div class="brand-icon"><i data-lucide="gamepad-2"></i></div><div><strong>PIXELPLAY</strong><small>Free Web Arcade</small></div></div>
+ <div class="search"><i data-lucide="search"></i><input id="search" placeholder="Find your next game… (Snake, 2048, .io)"></div>
+ <button class="btn primary" id="supportTop"><i data-lucide="heart" style="width:15px;vertical-align:middle"></i> Support</button>
+</header>
+<section class="hero"><div class="eyebrow">✦ Your next favourite game is here</div><h1>Press play. <span>Have fun.</span></h1><p>Instant games, big vibes. Pick a game and jump right in.</p></section>
+<nav class="filters" id="filters"></nav><main><div class="grid" id="gamesGrid"></div><div id="empty" class="empty hidden"><h3>No games found</h3><p>Try another search or category.</p><button class="btn primary" id="showAll">Show All Games</button></div></main>
+<footer><div class="footer-left"><span class="copyright" id="copyright">© 2026 PIXELPLAY</span><button class="btn small" id="anywhere">Play instant web game anywhere</button></div><div class="footer-right"><button class="btn small" id="supporters">Supporters</button><button class="btn small primary" id="supportBottom">Support via Whop</button></div></footer>
+</div>
+<section id="adminPage" class="admin-page hidden"></section>
+<section id="player" class="player hidden"></section>
+<div id="modalRoot"></div><div id="toast" class="toast hidden"></div>
+<script src="app.js" defer></script>
+</body></html>
