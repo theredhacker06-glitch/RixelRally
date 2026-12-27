@@ -16,8 +16,6 @@ Open `index.html` in a modern browser, or use VS Code Live Server.
 5. Choose branch `main` and folder `/(root)`, then Save.
 6. Your site will appear at `https://YOUR-USERNAME.github.io/pixelplay/`.
 
-## Admin
-Open the hidden Admin Studio using Ctrl+Shift+A (Cmd+Shift+A on Mac), or the Supporters portal. Demo code: `POKI-ADMIN-2026`.
 
 ## Important limitations
 This is a static GitHub Pages project. Custom games and Whop URL are stored in the current browser's `localStorage`; they do not sync to other visitors/devices. The admin code is visible in client-side JavaScript and is not secure authentication. Some external games block iframe embedding.
